@@ -35,26 +35,30 @@ If we think of each sugar as a block with a protruding knob (the 5ʹ phosphate) 
 <td>The sugar portion of RNA is Ribose.</td>
 </tr>
 <tr>
-<td>1.</td>
-<td>The sugar portion of DNA is 2-Deoxyribose.</td>
-<td>The sugar portion of RNA is Ribose.</td>
+<td>2.</td>
+<td>The bases present in DNA are adenine, guanine, cytosine and thymine.</td>
+<td>The bases present in RNA are adenine, guanine, cytosine and uracil.</td>
 </tr>
 <tr>
-<td>1.</td>
-<td>The sugar portion of DNA is 2-Deoxyribose.</td>
-<td>The sugar portion of RNA is Ribose.</td>
+<td>3.</td>
+<td>DNA is self-replicating.</td>
+<td>RNA is synthesized from DNA on an as-needed basis.</td>
 </tr>
 <tr>
-<td>1.</td>
-<td>The sugar portion of DNA is 2-Deoxyribose.</td>
-<td>The sugar portion of RNA is Ribose.</td>
+<td>4.</td>
+<td>Purine and Pyrimidine bases are equal in number.</td>
+<td>There is no proportionality in between the number of Purine and Pyrimidine bases.</td>
 </tr>
 <tr>
-<td>1.</td>
-<td>The sugar portion of DNA is 2-Deoxyribose.</td>
-<td>The sugar portion of RNA is Ribose.</td>
+<td>5.</td>
+<td>The helix geometry of DNA is of B-Form (A or Z also present).</td>
+<td>The helix geometry of RNA is of A-Form.</td>
 </tr>
-
+<tr>
+<td>6.</td>
+<td>DNA is a double-stranded molecule consisting of a long chain of nucleotides..</td>
+<td>RNA usually is a single-strand helix consisting of shorter chains of nucleotides.</td>
+</tr>
 </tbody>
 </table>
 
@@ -66,3 +70,4 @@ If we think of each sugar as a block with a protruding knob (the 5ʹ phosphate) 
 
 ## References
 * Britannica, The Editors of Encyclopaedia. "Molecular biology". Encyclopedia Britannica, 14 Jun. 2020, https://www.britannica.com/science/molecular-biology. Accessed 15 October 2021.
+* https://microbiologyinfo.com/differences-between-dna-and-rna/
