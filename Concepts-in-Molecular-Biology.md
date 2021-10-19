@@ -62,12 +62,215 @@ If we think of each sugar as a block with a protruding knob (the 5ʹ phosphate) 
 </tbody>
 </table>
 
+<table>
+    <caption><b>The 20 Amino Acids<b></caption>
+    <thead>
+        <tr>
+            <th>Amino Acid</th>
+            <th>3-Letter Code</th>
+            <th>1-Letter Code</th>
+            <th>RNA Codons</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Glycine</td>
+            <td>Gly</td>
+            <td>G</td>
+            <td>GGA<br>GGG<br>GGU<br>GGC</td>
+        </tr>
+        <tr>
+            <td>Alanine</td>
+            <td>Ala</td>
+            <td>A</td>
+            <td>GCU<br>GCC<br>GCA<br>GCG</td>
+        </tr>
+        <tr>
+            <td>Proline</td>
+            <td>Pro</td>
+            <td>P</td>
+            <td>CCU<br>CCC<br>CCA<br>CCG</td>
+        </tr>
+        <tr>
+            <td>Valine</td>
+            <td>Val</td>
+            <td>V</td>
+            <td>GUU<br>GUC<br>GUA<br>GUG</td>
+        </tr>
+        <tr>
+            <td>Leucine</td>
+            <td>Leu</td>
+            <td>L</td>
+            <td>UUA<br>UUG<br>CUU<br>CUC<br>CUA<br>CUG</td>
+        </tr>
+        <tr>
+            <td>Isoleucine</td>
+            <td>Ile</td>
+            <td>I</td>
+            <td>AUU<br>AUC<br>AUA<br></td>
+        </tr>
+        <tr>
+            <td>Methionine</td>
+            <td>Met</td>
+            <td>M</td>
+            <td>AUG<br></td>
+        </tr>
+        <tr>
+            <td>Phenylalanine</td>
+            <td>Phe</td>
+            <td>F</td>
+            <td><br>UUU<br>UUC<br></td>
+        </tr>
+        <tr>
+            <td>Tyrosine</td>
+            <td>Tyr</td>
+            <td>Y</td>
+            <td><br>UAU<br>UAC<br></td>
+        </tr>
+        <tr>
+            <td>Tryptophan</td>
+            <td>Trp</td>
+            <td>W</td>
+            <td>UGG<br></td>
+        </tr>
+        <tr>
+            <td>Serine</td>
+            <td>Ser</td>
+            <td>S</td>
+            <td>UCU<br>UCC<br>UCA<br>UCG<br>AGU<br>AGC</td>
+        </tr>
+        <tr>
+            <td>Threonine</td>
+            <td>Thr</td>
+            <td>T</td>
+            <td>ACU<br>ACC<br>ACA<br>ACG</td>
+        </tr>
+        <tr>
+            <td>Cysteine</td>
+            <td>Cys</td>
+            <td>C</td>
+            <td><br>UGU<br>UGC<br></td>
+        </tr>
+        <tr>
+            <td>Asparagine</td>
+            <td>Asn</td>
+            <td>N</td>
+            <td><br>AAU<br>AAC<br></td>
+        </tr>
+        <tr>
+            <td>Glutamine</td>
+            <td>Gln</td>
+            <td>Q</td>
+            <td><br>CAA<br>CAG<br></td>
+        </tr>
+        <tr>
+            <td>LySine</td>
+            <td>Lys</td>
+            <td>K</td>
+            <td><br>AAA<br>AAG<br></td>
+        </tr>
+        <tr>
+            <td>Histidine</td>
+            <td>His</td>
+            <td>H</td>
+            <td><br>CAU<br>CAC<br></td>
+        </tr>
+        <tr>
+            <td>Arginine</td>
+            <td>Arg</td>
+            <td>R</td>
+            <td>AGA<br>AGG<br>CGU<br>CGC<br>CGA<br>CGG </td>
+        </tr>
+        <tr>
+            <td>Asparate</td>
+            <td>Asp</td>
+            <td>D</td>
+            <td><br>GAU<br>GAC<br></td>
+        </tr>
+        <tr>
+            <td>Glutamate</td>
+            <td>Glu</td>
+            <td>E</td>
+            <td><br>GAA<br>GAG<br></td>
+        </tr>
+        <tr>
+            <td colspan="3">Stop Codon</td>
+            <td>UAA<br>UAG<br>UGA<br></td>
+        </tr>
+        <tr>
+            <td colspan="3">Start Codon</td>
+            <td>AUG</td>
+        </tr>
+    </tbody>
+</table>
 
+<h2>Open Reading Frame (ORF) and it's usefellness</h2>
+<p>An open reading frame is a portion of DNA molecule that, when translated into amino acids, contains no stop codons.<br>
+Open reading frames are commonly used to assist in gene prediction
+</p>
 
+<h2>Genetic Mutations</h2>
+<p>A mutation is a change in DNA sequence that may occur as a result of DNA copying errors made during cell division, exposure to ionizing radiation, exposure to chemicals called mutagens, or infections by viruses.<br>
+Germ line mutations occur in the eggs and sperm and can be passed on to offspring, while somatic mutations occur in body cells and are not passed on.</p>
 
+<table width="" height="" border="1" cellspacing="" cellpadding="" style="; border: 1px; ">
+    <tbody>
+        <tr>
+            <td class="" valign="top" width="144"><strong>Class of Mutation</strong></td>
+            <td class="" valign="top" width="144"><strong>Type of Mutation</strong></td>
+            <td class="" valign="top" width="144"><strong>Description</strong></td>
+            <td class="" valign="top" width="144"><strong>Human Disease(s) Linked to This Mutation</strong></td>
+        </tr>
+        <tr>
+            <td class="" valign="top" width="144" rowspan="3"><span class="ontologyTermLink" onmouseover="showDescription(&quot;3&quot;,this);return false;">Point mutation</span> </td>
+            <td class="" valign="top" width="144">Substitution</td>
+            <td class="" valign="top" width="144">One base is incorrectly added during replication and replaces the pair in the corresponding position on the <span class="glossaryTermLink" onmouseover="showGloDescription(&quot;282&quot;,this);return false;">complementary</span> strand</td>
+            <td class="" valign="top" width="144">Sickle-cell anemia</td></tr>
+        <tr>
+            <td class="" valign="top" width="144"><span class="glossaryTermLink" onmouseover="showGloDescription(&quot;797&quot;,this);return false;">Insertion</span></td>
+            <td class="" valign="top" width="144">One or more extra nucleotides are inserted into replicating DNA, often resulting in a frameshift</td>
+            <td class="" valign="top" width="144">One form of beta-thalassemia</td></tr>
+        <tr>
+            <td class="" valign="top" width="144">Deletion</td>
+            <td class="" valign="top" width="144">One or more nucleotides is "skipped" during replication or otherwise excised, often resulting in a frameshift</td>
+            <td class="" valign="top" width="144">Cystic fibrosis</td>
+        </tr>
+        <tr>
+            <td class="" valign="top" width="144" rowspan="4">Chromosomal mutation</td>
+            <td class="" valign="top" width="144"><span class="ontologyTermLink" onmouseover="showDescription(&quot;246&quot;,this);return false;">Inversion</span></td>
+            <td class="" valign="top" width="144">One region of a chromosome is flipped and reinserted</td>
+            <td class="" valign="top" width="144">Opitz-Kaveggia <span class="glossaryTermLink" onmouseover="showGloDescription(&quot;1537&quot;,this);return false;">syndrome</span></td></tr>
+        <tr>
+            <td class="" valign="top" width="144"><a href="/scitable/topicpage/DNA-Deletion-and-Duplication-and-the-Associated-331" onclick="return isUDV('/topicpage/DNA-Deletion-and-Duplication-and-the-Associated-331');" title="Deletion" class="">Deletion</a> </td>
+            <td class="" valign="top" width="144">A region of a chromosome is lost, resulting in the absence of all the genes in that area</td>
+            <td class="" valign="top" width="144"><span class="ontologyTermLink" onmouseover="showDescription(&quot;263&quot;,this);return false;">Cri du chat</span> syndrome</td></tr>
+        <tr>
+            <td class="" valign="top" width="144"><a href="/scitable/topicpage/DNA-Deletion-and-Duplication-and-the-Associated-331" onclick="return isUDV('/topicpage/DNA-Deletion-and-Duplication-and-the-Associated-331');" title="Duplication" class=""><span class="ontologyTermLink" onmouseover="showDescription(&quot;70&quot;,this);return false;">Duplication</span></a> </td>
+            <td class="" valign="top" width="144">A region of a chromosome is repeated, resulting in an increase in dosage from the genes in that region</td>
+            <td class="" valign="top" width="144">Some cancers</td>
+        </tr>
+        <tr>
+            <td class="" valign="top" width="144"><a href="/scitable/topicpage/Human-Chromosome-Translocations-and-Cancer-23487" onclick="return isUDV('/topicpage/Human-Chromosome-Translocations-and-Cancer-23487');" title="Translocation" class=""><span class="ontologyTermLink" onmouseover="showDescription(&quot;244&quot;,this);return false;">Translocation</span></a> </td>
+            <td class="" valign="top" width="144">A region from one chromosome is aberrantly attached to another chromosome</td>
+            <td class="" valign="top" width="144">One form of leukemia</td>
+        </tr>
+        <tr>
+            <td class="" valign="top" width="144" rowspan="2">Copy number variation</td>
+            <td class="" valign="top" width="144">Gene amplification</td>
+            <td class="" valign="top" width="144">The number of tandem copies of a <span class="glossaryTermLink" onmouseover="showGloDescription(&quot;876&quot;,this);return false;">locus</span> is increased</td>
+            <td class="" valign="top" width="144">Some breast cancers</td>
+        </tr>
+        <tr>
+            <td class="" valign="top" width="144"><span class="glossaryTermLink" onmouseover="showGloDescription(&quot;521&quot;,this);return false;">Expanding trinucleotide repeat</span></td>
+            <td class="" valign="top" width="144">The normal number of repeated trinucleotide sequences is expanded</td>
+            <td class="" valign="top" width="144">Fragile X syndrome, <a href="/scitable/content/Huntington-s-disease-Genetics-lends-a-hand-13997" onclick="return isUDV('/content/Huntington-s-disease-Genetics-lends-a-hand-13997');" title="Huntington's disease" class="">Huntington's disease</a> </td>
+        </tr>
+</tbody>
+</table>
 
-
-
-## References
+## References 
+* David L. Nelson, Michael M. Cox. Lehninger Principles of Biochemistry, Fifth Edition. New York, W.H. Freeman and Company.
+* Bruce Albert, Alexander Johnson, Julian Lewis, David Morgan, Martin Raff, Keith Roberts Peter Walter. Molecular Biology of The Cell, Sixth Edition. 711 Third Avenue, New York, NY 10017, US 3 Park Square, Milton Park, Abingdon, OX14 4RN, UK. Published by Garland Science, Taylor & Francis Group, LLC, an informa business.
 * Britannica, The Editors of Encyclopaedia. "Molecular biology". Encyclopedia Britannica, 14 Jun. 2020, https://www.britannica.com/science/molecular-biology. Accessed 15 October 2021.
+* NIH, National Human Genome Research Institute. About Genomics, https://www.genome.gov/genetics-glossary/Mutation
 * https://microbiologyinfo.com/differences-between-dna-and-rna/
